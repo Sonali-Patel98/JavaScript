@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <form id="form">
+            <label>Name</label><br>
+            <input type="text" id="name"><br>
+            <span id="nameErr"></span><br>
+            <label>Email</label><br>
+            <input type="email" id="email"><br>
+            <div id="emailErr"></div><br>
+            <label>Password</label><br>
+            <input type="password" id="pass"><br>
+            <div id="passErr"></div><br>
+            <button id="btn">sumbit</button>
+    </form>
+    <script>
+        let form=document.getElementById("form");
+        form.onsubmit=function(e){
+            e.preventDefault();
+            let name=document.getElementById("name").value.trim();
+            let email=document.getElementById("email").value.trim();
+            let pass=document.getElementById("pass").value.trim();
+            
+            let nameErr=document.getElementById("nameErr");
+            let emailErr=document.getElementById("emailErr");
+            let passErr=document.getElementById("passErr");
+             // clear old errors
+            nameErr.textContent = "";
+            emailErr.textContent = "";
+            passErr.textContent = "";
+            let valid=true;
+
+            // Name validation
+            if (name === "") {
+            nameErr.textContent = "Name is required";
+            valid = false;
+            }
+            if(email === ""){
+                emailErr.textContent="email is required";
+                 valid = false;
+            }
+            else if(!email.includes("@")){
+                emailErr.textContent="email must contain @";
+                 valid = false;
+            }
+            if(pass===""){
+                passErr.textContent="password must contain";
+                valid=false;
+            }
+            else if(pass.length<8){
+                passErr.textContent="pasword must be at least 8 characters";
+                valid=false;
+            }
+            if(valid){
+                form.submit();
+            }
+            // Remove errors dynamically on typing
+            document.querySelectorAll("input").forEach(input => {
+            input.addEventListener("input", () => {
+                document.getElementById(input.id + "Err").textContent = "";
+                });
+            });
+        } 
+    </script>
+</body>
+</html>

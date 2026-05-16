@@ -1,0 +1,12 @@
+#text{
+    background-color: yellowgreen;
+    color:black;
+    height: 2rem;
+    text-align: center;
+}
+button{
+    background-color: black;
+    color: wheat;
+    height: 2rem;
+    text-align: center;
+}

@@ -1,0 +1,30 @@
+.btn{
+    height: 7rem;
+    width: 7rem;
+    border: 5px solid black;
+    border-radius: 20px;
+    text-align: center;
+    margin: 2rem;
+}
+.container{
+    display:flex;
+    justify-content: center;
+} 
+body{
+    text-align: center;
+}
+.one{
+    background-color: #d95980;
+}
+.two{
+    background-color: #63aac0;
+}
+.three{
+    background-color: #f99b45;
+}
+.four{
+    background-color: purple;
+}
+.flash{
+    background-color: white;
+}

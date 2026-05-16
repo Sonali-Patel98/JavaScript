@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Blogs</title>
+    <link rel="stylesheet" href="/AllBlog.css">
+</head>
+<body>
+    <h1>My BLog Management System</h1>
+    <h2>All Blogs</h2>
+    
+        <% for(let post of array){ %>
+            <div class="container">
+                <h2><%=post.title%></h2>
+                <h4><%=post.content%></h4>
+            </div>
+        <%}%>
+        <button><a href="http://localhost:8800/form">Add new Posts</a></button>
+</body>
+</html>

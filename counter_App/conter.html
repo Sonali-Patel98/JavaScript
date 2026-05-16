@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <input type="text" id="txt">
+    <p id="pra"></p>
+    <script>
+        let txt=document.getElementById("txt");
+        let pra=document.getElementById("pra");
+        let limit=10;
+        
+    </script> -->
+
+
+
+<input type="text" id="txt">
+<p id="count"></p>
+
+<script>
+let txt = document.getElementById("txt");
+let count = document.getElementById("count");
+let limit = 10;
+
+txt.oninput=function(){
+    if (txt.value.length > limit) {
+        txt.value = txt.value.slice(0, limit);
+    }
+    count.textContent = txt.value.length + "/" + limit;
+};
+</script>
+</body>
+</html>

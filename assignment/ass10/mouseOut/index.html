@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mouseout Example</title>
+</head>
+<body>
+  <div id="box" style="width:200px;height:200px;background-color:lightblue;text-align:center;line-height:200px;">
+    <!-- Hover over me -->
+  </div>
+
+  <script>
+    let box = document.getElementById("box");
+
+    box.addEventListener("mouseout", function() {
+      box.style.backgroundColor = "lightcoral";
+    //   box.innerText = "Mouse Out!";
+    });
+
+    box.addEventListener("mouseover", function() {
+      box.style.backgroundColor = "lightgreen";
+      box.innerText = "Mouse Over!";
+    });
+  </script>
+</body>
+</html>

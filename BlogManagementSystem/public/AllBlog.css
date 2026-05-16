@@ -1,0 +1,17 @@
+.container{
+    height: 10rem;
+    width: 25rem;
+    border: 1px solid white;
+    background-color: blanchedalmond;
+    border-radius: 1rem;
+}
+.container h4,h2{
+    margin-left: 1rem;
+}
+h4{
+    line-height: 0px;
+    font-weight: lighter;
+}
+a{
+    text-decoration: none;
+}

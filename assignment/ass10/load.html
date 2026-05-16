@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img id="myImg" src="image.png">
+    <script>
+        let img = document.getElementById("myImg");
+
+        // img.addEventListener("load", function() {
+        //     console.log("Image is fully loaded!");
+        // });
+        window.addEventListener("load", function() {
+        let h1 = document.querySelector("#myImg");
+        h1.style.color = "red";   // Ab dikhega
+    });
+
+    </script>
+</body>
+</html>

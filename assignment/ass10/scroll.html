@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Scroll Event Example</title>
+  <style>
+    body {
+      height: 2000px; /* makes page scrollable */
+      background: linear-gradient(lightblue, lightpink);
+    }
+    #info {
+      position: fixed;
+      top: 10px;
+      left: 10px;
+      background: white;
+      padding: 10px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px gray;
+    }
+  </style>
+</head>
+<body>
+  <div id="info">Scroll position: 0px</div>
+
+  <script>
+    let info = document.getElementById("info");
+
+    window.addEventListener("scroll", function() {
+      let scrollY = window.scrollY; // distance from top
+      info.innerText = "Scroll Position:"+scrollY + "px";
+    });
+  </script>
+</body>
+</html>
